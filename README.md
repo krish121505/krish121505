@@ -7,6 +7,7 @@ I build voice assistants, AI agents and automation that run on real machines and
 </p>
 
 <p align="center">
+  <a href="https://krish121505.github.io"><img src="https://img.shields.io/badge/Portfolio-See%20it%20live-2f5bff?style=for-the-badge" alt="Portfolio: see it live"/></a>
   <a href="https://www.linkedin.com/in/krish-shaw-8495b5219"><img src="https://img.shields.io/badge/LinkedIn-Krish%20Shaw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Based%20in-Kolkata%2C%20India-111?style=for-the-badge" alt="Kolkata"/>
   <img src="https://img.shields.io/badge/Open%20to-AI%20%26%20automation%20work-2ea44f?style=for-the-badge" alt="Open to work"/>
@@ -33,6 +34,7 @@ A voice assistant that runs on my own Windows PC, built in Python. Not a chatbot
 ## Other builds
 
 - **Animated-eyes keychain (ESP32):** a tiny display that plays expressive animated eyes. Converted video into frame data the microcontroller can play smoothly, then took it from breadboard to a soldered standalone build.
+- **[Portfolio site](https://krish121505.github.io):** interactive, with live demos you can open and use on your phone.
 
 ## Tech I use
 
